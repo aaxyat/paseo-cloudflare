@@ -1,0 +1,9 @@
+{
+  "id": "cloudflare",
+  "name": "Cloudflare",
+  "description": "Attach Cloudflare's MCP servers to Paseo agents and sign in with OAuth.",
+  "media": [],
+  "requirements": {
+    "paseo": ">=0.17.6"
+  }
+}
