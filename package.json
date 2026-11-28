@@ -1,7 +1,7 @@
 {
   "name": "paseo-cloudflare",
   "version": "0.1.0",
-  "description": "Attach Cloudflare's MCP server and /cloudflare slash command to Paseo agents, with sign-in handled by the plugin.",
+  "description": "Attaches Cloudflare's MCP server and a /cloudflare slash command to Paseo agents. The plugin owns sign-in.",
   "license": "MIT",
   "repository": {
     "type": "git",
